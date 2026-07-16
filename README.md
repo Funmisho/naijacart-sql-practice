@@ -23,6 +23,12 @@ The data includes deliberate real-world messiness: some orders marked
 reviews, some customers who never ordered. It's meant to be practiced on,
 not just queried cleanly.
 
+## Database Schema Design
+
+Below is the Star Schema architecture used, generated via DBML:
+
+![Database Schema](schema/schema.png)
+
 ### Setup
 
 1. Create a database in PostgreSQL (e.g. `naijacart`).
